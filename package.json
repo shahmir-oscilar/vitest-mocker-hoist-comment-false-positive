@@ -1,0 +1,16 @@
+{
+  "name": "vitest-mocker-hoist-comment-false-positive",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:browser": "vitest --project=browser --run"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@vitest/browser-playwright": "^4.1.6",
+    "playwright": "^1.60.0",
+    "vite": "^8.0.13",
+    "vitest": "^4.1.6"
+  }
+}
